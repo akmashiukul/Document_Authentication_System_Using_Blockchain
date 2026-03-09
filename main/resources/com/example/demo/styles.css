@@ -1,0 +1,481 @@
+/* ============================================================
+   BlockchainDoc Login — styles.css
+   Theme: Dark terminal / blockchain aesthetic
+   ============================================================ */
+
+/* ── Root pane (full window background) ─────────────────── */
+.root-pane {
+    -fx-background-color: #0a0d12;
+    -fx-alignment: center;
+}
+
+/* ── Card wrapper (clips the scan bar) ──────────────────── */
+.card-wrapper {
+    -fx-background-color: transparent;
+}
+
+/* ── Card ────────────────────────────────────────────────── */
+.card {
+    -fx-background-color: #10151d;
+    -fx-border-color: rgba(255,255,255,0.07);
+    -fx-border-width: 1px;
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.70), 60, 0, 0, 20);
+}
+
+/* ── Hash decoration ─────────────────────────────────────── */
+.hash-line {
+    -fx-font-family: "Courier New";
+    -fx-font-size: 9px;
+    -fx-text-fill: rgba(0,229,192,0.18);
+    -fx-max-width: Infinity;
+}
+
+/* ── Header ──────────────────────────────────────────────── */
+.eyebrow {
+    -fx-font-family: "Courier New";
+    -fx-font-size: 10px;
+    -fx-text-fill: #00e5c0;
+    -fx-letter-spacing: 3px;
+    /* JavaFX doesn't support text-transform, keep uppercase in text */
+}
+
+.title-label {
+    -fx-font-family: "Georgia";
+    -fx-font-size: 34px;
+    -fx-font-style: italic;
+    -fx-text-fill: #e8eaf0;
+}
+
+/* ── Field labels ─────────────────────────────────────────── */
+.field-label {
+    -fx-font-family: "Courier New";
+    -fx-font-size: 10px;
+    -fx-text-fill: #5a6278;
+}
+
+/* ── Input fields ─────────────────────────────────────────── */
+.input-field {
+    -fx-font-family: "Courier New";
+    -fx-font-size: 13px;
+    -fx-text-fill: #e8eaf0;
+    -fx-prompt-text-fill: #5a6278;
+    -fx-background-color: #161c27;
+    -fx-border-color: rgba(255,255,255,0.07);
+    -fx-border-width: 1px;
+    -fx-border-radius: 2px;
+    -fx-background-radius: 2px;
+    -fx-padding: 13px 16px 13px 16px;
+    -fx-max-width: Infinity;
+}
+
+.input-field:focused {
+    -fx-background-color: #131920;
+    -fx-border-color: rgba(0,229,192,0.40);
+    -fx-effect: dropshadow(gaussian, rgba(0,229,192,0.08), 12, 0, 0, 0);
+}
+
+/* ── Error label ─────────────────────────────────────────── */
+.error-label {
+    -fx-font-family: "Courier New";
+    -fx-font-size: 11px;
+    -fx-text-fill: #ff4d6a;
+    -fx-background-color: rgba(255,77,106,0.07);
+    -fx-border-color: rgba(255,77,106,0.25);
+    -fx-border-width: 1px;
+    -fx-border-radius: 2px;
+    -fx-background-radius: 2px;
+    -fx-padding: 10px 14px 10px 14px;
+    -fx-max-width: Infinity;
+}
+
+/* ── Primary button ───────────────────────────────────────── */
+.btn-primary {
+    -fx-font-family: "Courier New";
+    -fx-font-size: 12px;
+    -fx-text-fill: #00e5c0;
+    -fx-background-color: transparent;
+    -fx-border-color: #00e5c0;
+    -fx-border-width: 1px;
+    -fx-border-radius: 2px;
+    -fx-background-radius: 2px;
+    -fx-padding: 14px 0px 14px 0px;
+    -fx-cursor: hand;
+}
+
+.btn-primary:hover {
+    -fx-background-color: #00e5c0;
+    -fx-text-fill: #0a0d12;
+    -fx-effect: dropshadow(gaussian, rgba(0,229,192,0.30), 16, 0, 0, 0);
+}
+
+.btn-primary:pressed {
+    -fx-background-color: #00c4a7;
+    -fx-text-fill: #0a0d12;
+    -fx-scale-x: 0.99;
+    -fx-scale-y: 0.99;
+}
+
+/* ── Footer ───────────────────────────────────────────────── */
+.footer {
+    -fx-border-color: rgba(255,255,255,0.07);
+    -fx-border-width: 1px 0 0 0;
+    -fx-padding: 20px 0 0 0;
+}
+
+.footer-text {
+    -fx-font-family: "Courier New";
+    -fx-font-size: 10px;
+    -fx-text-fill: #5a6278;
+}
+
+/* ── Chain status dot ─────────────────────────────────────── */
+.chain-dot {
+    -fx-fill: #00e5c0;
+    -fx-effect: dropshadow(gaussian, #00e5c0, 8, 0.6, 0, 0);
+}
+
+/* ── Two-column layout ───────────────────────────────────── */
+.left-panel {
+    -fx-padding: 0px 48px 0px 0px;
+}
+
+.col-divider {
+    -fx-stroke: rgba(255,255,255,0.07);
+    -fx-stroke-width: 1px;
+}
+
+.right-panel {
+    /* left padding applied via FXML Insets */
+}
+
+/* ── Tagline ─────────────────────────────────────────────── */
+.tagline {
+    -fx-font-family: "Courier New";
+    -fx-font-size: 12px;
+    -fx-text-fill: #a0a8bc;
+    -fx-line-spacing: 4px;
+}
+
+/* ── Stats ───────────────────────────────────────────────── */
+.stat-val {
+    -fx-font-family: "Courier New";
+    -fx-font-size: 14px;
+    -fx-text-fill: #00e5c0;
+    -fx-font-weight: bold;
+}
+
+.stat-key {
+    -fx-font-family: "Courier New";
+    -fx-font-size: 9px;
+    -fx-text-fill: #5a6278;
+}
+
+.stat-divider {
+    -fx-stroke: rgba(255,255,255,0.07);
+    -fx-stroke-width: 1px;
+}
+
+
+/* ── Scan bar (animated via LoginController.java) ────────── */
+.scan-bar {
+    -fx-background-color: linear-gradient(
+            to right,
+            transparent 0%,
+            rgba(0,229,192,0.18) 40%,
+            rgba(0,229,192,0.35) 50%,
+            rgba(0,229,192,0.18) 60%,
+            transparent 100%
+    );
+    -fx-effect: dropshadow(gaussian, rgba(0,229,192,0.4), 8, 0, 0, 0);
+}
+
+/* ── Hyperlink (if used) ─────────────────────────────────── */
+.hyperlink {
+    -fx-font-family: "Courier New";
+    -fx-font-size: 12px;
+    -fx-text-fill: #00e5c0;
+    -fx-border-color: transparent;
+}
+
+.hyperlink:hover {
+    -fx-text-fill: #ffffff;
+    -fx-underline: true;
+}
+
+/* ============================================================
+   Main Screen — TabPane + Document UI
+   ============================================================ */
+
+/* ── Top bar (replaces TabPane header) ───────────────────── */
+.top-bar {
+    -fx-background-color: #0a0d12;
+    -fx-border-color: transparent transparent rgba(255,255,255,0.07) transparent;
+    -fx-border-width: 0 0 1px 0;
+    -fx-min-height: 48px;
+    -fx-max-height: 48px;
+    -fx-padding: 0 16px 0 24px;
+}
+
+/* ── Tab toggle buttons ───────────────────────────────────── */
+.tab-btn {
+    -fx-font-family: "Courier New";
+    -fx-font-size: 11px;
+    -fx-text-fill: #5a6278;
+    -fx-background-color: transparent;
+    -fx-border-color: transparent transparent transparent transparent;
+    -fx-border-width: 0 0 2px 0;
+    -fx-border-radius: 0;
+    -fx-background-radius: 0;
+    -fx-padding: 14px 24px 12px 24px;
+    -fx-cursor: hand;
+    -fx-background-insets: 0;
+}
+
+.tab-btn:hover {
+    -fx-text-fill: #e8eaf0;
+    -fx-background-color: transparent;
+}
+
+.tab-btn-active {
+    -fx-text-fill: #00e5c0;
+    -fx-border-color: transparent transparent #00e5c0 transparent;
+    -fx-background-color: transparent;
+}
+
+/* ── Logout button ────────────────────────────────────────── */
+.btn-logout {
+    -fx-font-family: "Courier New";
+    -fx-font-size: 10px;
+    -fx-text-fill: #5a6278;
+    -fx-background-color: #10151d;
+    -fx-border-color: rgba(255,255,255,0.08);
+    -fx-border-width: 1px;
+    -fx-border-radius: 2px;
+    -fx-background-radius: 2px;
+    -fx-background-insets: 0;
+    -fx-padding: 6px 14px 6px 14px;
+    -fx-cursor: hand;
+    -fx-letter-spacing: 1px;
+}
+
+/* Hover: bleed into the theme's error/danger red — deliberate and contextual */
+.btn-logout:hover {
+    -fx-text-fill: #ff4d6a;
+    -fx-background-color: rgba(255,77,106,0.07);
+    -fx-border-color: rgba(255,77,106,0.35);
+    -fx-effect: dropshadow(gaussian, rgba(255,77,106,0.18), 10, 0, 0, 0);
+}
+
+/* Pressed: full red fill, dark text — same fill-on-press as btn-primary/btn-success */
+.btn-logout:pressed {
+    -fx-text-fill: #0a0d12;
+    -fx-background-color: #ff4d6a;
+    -fx-border-color: #ff4d6a;
+    -fx-effect: dropshadow(gaussian, rgba(255,77,106,0.40), 12, 0, 0, 0);
+    -fx-scale-x: 0.98;
+    -fx-scale-y: 0.98;
+}
+
+/* ── TabPane shell ───────────────────────────────────────── */
+.main-tab-pane {
+    -fx-background-color: #0a0d12;
+    -fx-tab-min-height: 44px;
+    -fx-tab-max-height: 44px;
+    -fx-padding: 0;
+}
+
+/* The grey strip behind all tabs — must override ALL sub-nodes */
+.main-tab-pane > .tab-header-area {
+    -fx-background-color: #0a0d12;
+    -fx-padding: 0 0 0 24px;
+}
+
+.main-tab-pane > .tab-header-area > .tab-header-background {
+    -fx-background-color: #0a0d12;
+    -fx-border-color: transparent transparent rgba(255,255,255,0.07) transparent;
+    -fx-border-width: 0 0 1px 0;
+}
+
+.main-tab-pane > .tab-header-area > .headers-region {
+    -fx-background-color: #0a0d12;
+}
+
+.main-tab-pane > .tab-header-area > .control-buttons-tab {
+    -fx-background-color: #0a0d12;
+}
+
+/* Individual tab */
+.main-tab-pane .tab {
+    -fx-background-color: #0a0d12;
+    -fx-border-color: transparent;
+    -fx-padding: 10px 24px 10px 24px;
+    -fx-cursor: hand;
+    -fx-background-insets: 0;
+    -fx-background-radius: 0;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+.main-tab-pane .tab > .tab-container {
+    -fx-background-color: #0a0d12;
+}
+
+.main-tab-pane .tab .tab-label {
+    -fx-font-family: "Courier New";
+    -fx-font-size: 11px;
+    -fx-text-fill: #5a6278;
+    -fx-letter-spacing: 1px;
+}
+
+/* Selected tab */
+.main-tab-pane .tab:selected {
+    -fx-background-color: #0a0d12;
+    -fx-border-color: transparent transparent #00e5c0 transparent;
+    -fx-border-width: 0 0 2px 0;
+    -fx-background-insets: 0;
+}
+
+.main-tab-pane .tab:selected > .tab-container {
+    -fx-background-color: #0a0d12;
+}
+
+.main-tab-pane .tab:selected .tab-label {
+    -fx-text-fill: #00e5c0;
+}
+
+/* Hover tab */
+.main-tab-pane .tab:hover .tab-label {
+    -fx-text-fill: #e8eaf0;
+}
+
+/* Hide the default tab-header focus ring & close button */
+.main-tab-pane .tab:focused {
+    -fx-background-color: #0a0d12;
+    -fx-border-color: transparent;
+}
+
+/* Tab content area */
+.main-tab-pane > .tab-content-area {
+    -fx-background-color: #0a0d12;
+    -fx-padding: 0;
+}
+
+/* ── Tab content VBox ────────────────────────────────────── */
+.tab-content {
+    -fx-background-color: #0a0d12;
+    -fx-min-height: 556px;
+}
+
+/* ── Section title ───────────────────────────────────────── */
+.section-title {
+    -fx-font-family: "Georgia";
+    -fx-font-size: 28px;
+    -fx-font-style: italic;
+    -fx-text-fill: #e8eaf0;
+}
+
+/* ── File upload drop zone ───────────────────────────────── */
+.file-upload-zone {
+    -fx-font-family: "Courier New";
+    -fx-font-size: 12px;
+    -fx-text-fill: #5a6278;
+    -fx-background-color: #10151d;
+    -fx-border-color: rgba(255,255,255,0.07);
+    -fx-border-width: 1px;
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+    -fx-border-style: dashed;
+    -fx-padding: 40px 24px 40px 24px;
+    -fx-cursor: hand;
+    -fx-min-height: 120px;
+}
+
+.file-upload-zone:hover {
+    -fx-border-color: rgba(0,229,192,0.40);
+    -fx-text-fill: #e8eaf0;
+    -fx-background-color: #131920;
+    -fx-effect: dropshadow(gaussian, rgba(0,229,192,0.06), 16, 0, 0, 0);
+}
+
+.file-upload-zone:pressed {
+    -fx-background-color: #0e1319;
+    -fx-border-color: rgba(0,229,192,0.60);
+}
+
+/* ── File info row ───────────────────────────────────────── */
+.file-info-row {
+    -fx-background-color: #10151d;
+    -fx-border-color: rgba(255,255,255,0.07);
+    -fx-border-width: 1px;
+    -fx-border-radius: 2px;
+    -fx-background-radius: 2px;
+    -fx-padding: 10px 14px 10px 14px;
+}
+
+.file-name-label {
+    -fx-font-family: "Courier New";
+    -fx-font-size: 12px;
+    -fx-text-fill: #e8eaf0;
+}
+
+/* ── Success / verify button ─────────────────────────────── */
+.btn-success {
+    -fx-font-family: "Courier New";
+    -fx-font-size: 12px;
+    -fx-text-fill: #00b4d8;
+    -fx-background-color: transparent;
+    -fx-border-color: #00b4d8;
+    -fx-border-width: 1px;
+    -fx-border-radius: 2px;
+    -fx-background-radius: 2px;
+    -fx-padding: 14px 0px 14px 0px;
+    -fx-cursor: hand;
+}
+
+.btn-success:hover {
+    -fx-background-color: #00b4d8;
+    -fx-text-fill: #0a0d12;
+    -fx-effect: dropshadow(gaussian, rgba(0,180,216,0.30), 16, 0, 0, 0);
+}
+
+.btn-success:pressed {
+    -fx-background-color: #0096c7;
+    -fx-text-fill: #0a0d12;
+    -fx-scale-x: 0.99;
+    -fx-scale-y: 0.99;
+}
+
+.btn-success:disabled,
+.btn-primary:disabled {
+    -fx-opacity: 0.3;
+    -fx-cursor: default;
+}
+
+/* ── Status label ────────────────────────────────────────── */
+.status-label {
+    -fx-font-family: "Courier New";
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #00e5c0;
+    -fx-padding: 8px 14px 8px 14px;
+    -fx-background-color: rgba(0,229,192,0.06);
+    -fx-border-color: rgba(0,229,192,0.20);
+    -fx-border-width: 1px;
+    -fx-border-radius: 2px;
+    -fx-background-radius: 2px;
+}
+
+/* ── Spinner / loader ────────────────────────────────────── */
+.chain-loader {
+    -fx-progress-color: #00e5c0;
+    -fx-accent: #00e5c0;
+}
+
+/* ── Subtitle label (legacy compat) ─────────────────────── */
+.subtitle-label {
+    -fx-font-family: "Courier New";
+    -fx-font-size: 11px;
+    -fx-text-fill: #a0a8bc;
+}
